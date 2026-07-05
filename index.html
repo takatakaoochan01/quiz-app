@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一般常識クイズ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg id="logo" class="logo" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" aria-label="ニコニコマークのロゴ">
+    <circle cx="250" cy="250" r="240" fill="#FFD500" stroke="#000" stroke-width="20"/>
+
+    <circle class="blush" cx="120" cy="260" r="26" fill="#ff8fa3"/>
+    <circle class="blush" cx="380" cy="260" r="26" fill="#ff8fa3"/>
+
+    <ellipse class="eye" cx="190" cy="180" rx="28" ry="58" fill="#000"/>
+    <ellipse class="eye" cx="310" cy="180" rx="28" ry="58" fill="#000"/>
+    <path class="laugh-eye" d="M 160 190 Q 190 148 220 190" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+    <path class="laugh-eye" d="M 280 190 Q 310 148 340 190" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+
+    <path d="M 110 290 Q 250 400 390 290" fill="none" stroke="#000" stroke-width="26" stroke-linecap="round"/>
+    <line x1="95" y1="278" x2="122" y2="296" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+    <line x1="405" y1="278" x2="378" y2="296" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+  </svg>
+
+  <div class="app">
+    <h1>一般常識クイズ</h1>
+
+    <div id="quiz-container" class="card">
+      <p class="progress"><span id="question-number">1</span> / <span id="question-total">5</span> 問</p>
+      <h2 id="question-text"></h2>
+
+      <div id="choices" class="choices"></div>
+
+      <p id="feedback" class="feedback"></p>
+
+      <button id="next-btn" class="btn" disabled>次へ</button>
+    </div>
+
+    <div id="result-container" class="card hidden">
+      <h2>結果発表</h2>
+      <p id="score-text" class="score-text"></p>
+
+      <div class="question-chart-wrap">
+        <canvas id="question-chart"></canvas>
+      </div>
+      <p class="qc-legend">
+        <span class="qc-legend-item"><span class="qc-swatch qc-swatch-correct"></span>正解</span>
+        <span class="qc-legend-item"><span class="qc-swatch qc-swatch-incorrect"></span>不正解</span>
+      </p>
+
+      <button id="restart-btn" class="btn">もう一度挑戦する</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
